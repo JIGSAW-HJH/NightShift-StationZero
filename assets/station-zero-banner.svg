@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-label="NIGHT SHIFT STATION ZERO, SCADA engineering simulation banner">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060e18"/><stop offset="0.62" stop-color="#0b2031"/><stop offset="1" stop-color="#08101b"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#1a3b4b" stroke-width="0.65" opacity="0.48"/></pattern>
+ <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f2f8ff"/><stop offset="1" stop-color="#8ee5ee"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="410" rx="16" fill="url(#bg)"/>
+<rect width="1200" height="410" rx="16" fill="url(#grid)"/>
+<rect x="2" y="2" width="1196" height="406" rx="15" fill="none" stroke="#286478" stroke-width="2"/>
+<path d="M28 59H1172" stroke="#1c4e61" stroke-width="1"/>
+<text x="32" y="34" fill="#62e3ef" font-size="17" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="bold">OS/07  ·  ORBITAL ENGINEERING NETWORK</text>
+<text x="1168" y="34" text-anchor="end" fill="#9bb8c8" font-size="15" font-family="Consolas,DejaVu Sans Mono,monospace">SECURE OPERATOR TERMINAL</text>
+<text x="36" y="137" fill="url(#title)" font-size="66" font-family="Arial,DejaVu Sans,sans-serif" font-weight="bold" letter-spacing="3">NIGHT SHIFT</text>
+<text x="40" y="209" fill="#66deee" font-size="67" font-family="Arial,DejaVu Sans,sans-serif" font-weight="bold" letter-spacing="3">STATION ZERO</text>
+<rect x="40" y="228" width="490" height="3" rx="2" fill="#66deee"/>
+<text x="40" y="261" fill="#afc8d4" font-size="20" font-family="Consolas,DejaVu Sans Mono,monospace">SPACE STATION ENGINEERING MANAGEMENT</text>
+<circle cx="50" cy="307" r="5" fill="#65e5ab" filter="url(#glow)"/>
+<text x="68" y="313" fill="#65e5ab" font-size="20" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="bold">ALL SYSTEMS NOMINAL</text>
+<text x="42" y="356" fill="#87a4b6" font-size="17" font-family="Consolas,DejaVu Sans Mono,monospace">REACTOR 6U   &gt;&gt;&gt;   MAIN BUS 6U   &gt;&gt;&gt;   LOAD 6U</text>
+<text x="42" y="388" fill="#4ebcc8" font-size="13" font-family="Consolas,DejaVu Sans Mono,monospace">POWER  /  COOLING  /  ATMOSPHERE  /  DIAGNOSTICS  /  MAINT</text>
+<rect x="722" y="88" width="447" height="275" rx="9" fill="#081521" fill-opacity="0.88" stroke="#286579"/>
+<text x="743" y="117" fill="#56cfdc" font-size="14" font-family="Consolas,DejaVu Sans Mono,monospace">LIVE SINGLE-LINE DIAGRAM  /  BUS + AUX</text>
+<rect x="750" y="175" width="105" height="49" rx="3" fill="#102633" stroke="#fa9859" stroke-width="1.5"/>
+<text x="763" y="194" fill="#d0dde8" font-size="13" font-family="Consolas,DejaVu Sans Mono,monospace">REACTOR</text>
+<text x="763" y="211" fill="#6de0ab" font-size="13" font-family="Consolas,DejaVu Sans Mono,monospace">6 / 6 UNITS</text>
+<path d="M855 199H1142" stroke="#67d7ec" stroke-width="3"/>
+<path d="M942 166V238" stroke="#67d7ec" stroke-width="5"/>
+<path d="M1014 199V150H1054" stroke="#65e4ba" stroke-width="2.5" fill="none"/>
+<path d="M1014 199V244H1054" stroke="#bf93f5" stroke-width="2.5" fill="none"/>
+<path d="M1120 199V275H1054" stroke="#74b4ff" stroke-width="2.5" fill="none"/>
+<g fill="#ffffff"><circle cx="1014" cy="199" r="4"/><circle cx="1120" cy="199" r="4"/></g>
+<rect x="1054" y="135" width="93" height="28" rx="2" stroke="#65e4ba" fill="#102531"/>
+<text x="1061" y="153" fill="#65e4ba" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace">LIFE  2U</text>
+<rect x="1054" y="230" width="93" height="28" rx="2" stroke="#bf93f5" fill="#102531"/>
+<text x="1060" y="249" fill="#c5a5ef" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace">COMMS 2U</text>
+<rect x="1054" y="261" width="93" height="28" rx="2" stroke="#74b4ff" fill="#102531"/>
+<text x="1058" y="280" fill="#95c7ff" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace">COOL  2U</text>
+<text x="748" y="331" fill="#64d6e2" font-size="13" font-family="Consolas,DejaVu Sans Mono,monospace">STATUS: ON DUTY</text>
+<rect x="1130" y="316" width="11" height="11" rx="2" fill="#6ae4b0"/>
+</svg>
